@@ -60,7 +60,7 @@ async def resolve_clip(
         "url": f"{cdn_match.group(1)}clips/{clip_id}.mp4",
         "title": payload.get("title") or "FACEIT clip",
         "map": payload.get("map"),
-        "round": payload.get("faceit_round"),
+        "round": payload.get("round"),
         "views": payload.get("views"),
     }
 
